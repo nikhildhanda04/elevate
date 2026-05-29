@@ -1,65 +1,120 @@
-import Image from "next/image";
+import Nav from "./components/Nav";
+import Hero from "./components/Hero";
+import PlatformStrip from "./components/PlatformStrip";
+import Statement from "./components/Statement";
+import Feature from "./components/Feature";
+import Stats from "./components/Stats";
+import Process from "./components/Process";
+import Testimonial from "./components/Testimonial";
+import CTASection from "./components/CTASection";
+import Footer from "./components/Footer";
+import { Reveal } from "./components/Reveal";
+import {
+  GoogleScene,
+  OtaScene,
+  SocialScene,
+  WebScene,
+  DashboardScene,
+} from "./components/iso/Scenes";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+    <>
+      <Nav />
+      <main>
+        <Hero />
+        <PlatformStrip />
+        <Statement />
+
+        <section id="services" className="mx-auto max-w-7xl px-5 sm:px-8">
+          <Reveal>
+            <div className="max-w-2xl">
+              <p className="text-sm font-medium uppercase tracking-[0.18em] text-accent">
+                What we do
+              </p>
+              <h2 className="mt-5 font-display text-4xl font-semibold leading-[1.04] tracking-[-0.02em] text-foreground sm:text-5xl">
+                Everything your business needs to win online — handled.
+              </h2>
+            </div>
+          </Reveal>
+
+          <div className="divide-y divide-line">
+            <Feature
+              index="01"
+              eyebrow="Google presence"
+              title="Own your spot on Google."
+              body="When someone searches for what you offer, you should be the obvious choice — with photos, hours, reviews, and directions that earn the click."
+              bullets={[
+                "Optimised Google Business Profile",
+                "Local SEO & Google Maps ranking",
+                "Review generation & responses",
+                "Posts, offers & Q&A management",
+              ]}
+              scene={<GoogleScene />}
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
+            <Feature
+              reverse
+              index="02"
+              eyebrow="Travel & booking platforms"
+              title="List where travellers actually book."
+              body="From MakeMyTrip to Booking.com, we set up and manage your listings so your rooms, rates, and photos look their best on every channel."
+              bullets={[
+                "Listings on MMT, Booking, Agoda & more",
+                "Rate, photo & inventory updates",
+                "Review & rating management",
+                "Channel performance tracking",
+              ]}
+              scene={<OtaScene />}
+            />
+            <Feature
+              index="03"
+              eyebrow="Social media"
+              title="Show up in the feed — consistently."
+              body="We plan, create, and schedule content that looks like your brand and brings in followers who turn into customers."
+              bullets={[
+                "Monthly content calendar",
+                "Reels, posts & stories",
+                "Community & DM management",
+                "Paid social campaigns",
+              ]}
+              scene={<SocialScene />}
+            />
+            <Feature
+              reverse
+              index="04"
+              eyebrow="Website"
+              title="A website that turns lookers into bookers."
+              body="Fast, beautiful, and built to convert — with direct booking, your story, and everything a guest needs to say yes."
+              bullets={[
+                "Conversion-focused design",
+                "Direct booking & enquiries",
+                "Mobile-first & lightning fast",
+                "SEO foundations built in",
+              ]}
+              scene={<WebScene />}
+            />
+            <Feature
+              index="05"
+              eyebrow="Management dashboard"
+              title="Run it all from one place."
+              body="Bookings, reviews, messages, and analytics from every platform — together in a single dashboard built for busy owners."
+              bullets={[
+                "Unified bookings & reviews",
+                "Performance analytics",
+                "Content scheduling",
+                "Alerts that actually matter",
+              ]}
+              scene={<DashboardScene />}
+            />
+          </div>
+        </section>
+
+        <Stats />
+        <Process />
+        <Testimonial />
+        <CTASection />
       </main>
-    </div>
+      <Footer />
+    </>
   );
 }

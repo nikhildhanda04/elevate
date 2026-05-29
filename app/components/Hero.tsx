@@ -84,7 +84,7 @@ export default function Hero() {
             </a>
           </motion.div>
 
-          <motion.div
+          {/* <motion.div
             variants={item}
             className="mt-9 flex items-center gap-3 text-sm text-muted"
           >
@@ -98,15 +98,12 @@ export default function Hero() {
               ))}
             </div>
             Trusted by 120+ local businesses
-          </motion.div>
+          </motion.div> */}
         </motion.div>
 
         {/* isometric command-centre with parallax */}
         <motion.div
           style={reduce ? undefined : { y: sceneY, scale: sceneScale }}
-          initial={reduce ? false : { opacity: 0, scale: 0.94 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 1, ease: EASE, delay: 0.25 }}
           className="relative"
         >
           <HeroScene />

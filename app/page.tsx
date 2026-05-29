@@ -2,6 +2,7 @@ import Nav from "./components/Nav";
 import Hero from "./components/Hero";
 import PlatformStrip from "./components/PlatformStrip";
 import Statement from "./components/Statement";
+import Figures from "./components/Figures";
 import Feature from "./components/Feature";
 import Stats from "./components/Stats";
 import Process from "./components/Process";
@@ -25,6 +26,7 @@ export default function Home() {
         <Hero />
         <PlatformStrip />
         <Statement />
+        <Figures />
 
         <section
           id="services"

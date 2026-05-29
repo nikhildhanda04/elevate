@@ -1,10 +1,7 @@
 /*
- * Fonts are self-hosted via next/font/google in app/layout.tsx and exposed as
- * CSS variables on <html>. Here they're wired into Tailwind v4's theme:
- *   font-display -> Bricolage Grotesque (oversized headlines, logo)
- *   font-sans    -> Hanken Grotesk (body, nav, UI)
+ * Bricolage Grotesque (display) + Hanken Grotesk (body) — loaded in app/layout.tsx
  */
 @theme {
-  --font-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-hanken), ui-sans-serif, system-ui, sans-serif;
 }

@@ -35,7 +35,7 @@ export default function Hero() {
     <section
       id="top"
       ref={ref}
-      className="relative overflow-hidden px-5 pb-12 pt-32 sm:px-8 sm:pt-40"
+      className="relative overflow-hidden px-5 pb-20 pt-36 sm:px-8 sm:pb-28 sm:pt-44"
     >
       {/* atmosphere */}
       <div className="pointer-events-none absolute inset-0 bg-dotgrid opacity-60 [mask-image:radial-gradient(ellipse_70%_55%_at_50%_0%,#000,transparent)]" />
@@ -47,17 +47,9 @@ export default function Hero() {
         animate="show"
         className="relative mx-auto flex max-w-4xl flex-col items-center text-center"
       >
-        <motion.span
-          variants={item}
-          className="inline-flex items-center gap-2 rounded-full border border-line bg-surface px-4 py-1.5 text-xs font-medium tracking-wide text-muted"
-        >
-          <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-          Digital growth for local business
-        </motion.span>
-
         <motion.h1
           variants={item}
-          className="mt-6 font-display text-5xl font-semibold leading-[0.98] tracking-[-0.03em] text-foreground sm:text-6xl md:text-7xl"
+          className="font-display text-5xl font-semibold leading-[0.98] tracking-[-0.03em] text-foreground sm:text-6xl md:text-7xl"
         >
           Get discovered{" "}
           <span className="text-accent">everywhere</span>
@@ -66,7 +58,7 @@ export default function Hero() {
 
         <motion.p
           variants={item}
-          className="mt-7 max-w-2xl text-lg leading-relaxed text-muted"
+          className="mt-10 max-w-2xl text-lg leading-relaxed text-muted"
         >
           Elevate puts hotels, cafés, and local brands on Google, travel
           platforms, and social — then runs it all from one dashboard. More
@@ -75,11 +67,11 @@ export default function Hero() {
 
         <motion.div
           variants={item}
-          className="mt-9 flex flex-col items-center gap-3 sm:flex-row"
+          className="mt-12 flex flex-col items-center gap-4 sm:flex-row"
         >
           <a
             href="#contact"
-            className="rounded-full bg-accent px-7 py-3.5 text-sm font-semibold text-white shadow-[0_10px_30px_rgba(27,54,255,0.28)] transition-transform duration-200 hover:scale-[1.03]"
+            className="rounded-full bg-accent px-7 py-3.5 text-sm font-semibold text-accent-foreground shadow-[0_10px_40px_rgba(250,204,21,0.22)] transition-transform duration-200 hover:scale-[1.03]"
           >
             Book a free growth audit
           </a>
@@ -96,7 +88,7 @@ export default function Hero() {
           className="mt-7 flex items-center gap-3 text-sm text-muted"
         >
           <div className="flex -space-x-2">
-            {["#111111", "#2a2a2a", "#6f6f6f", "#d9d9d9"].map((c) => (
+            {["#facc15", "#ca8a04", "#525252", "#262626"].map((c) => (
               <span
                 key={c}
                 className="h-7 w-7 rounded-full border-2 border-background"
@@ -111,7 +103,7 @@ export default function Hero() {
       {/* isometric command-centre with parallax */}
       <motion.div
         style={reduce ? undefined : { y: sceneY, scale: sceneScale }}
-        className="relative mx-auto mt-14 max-w-5xl"
+        className="relative mx-auto mt-20 max-w-5xl sm:mt-24"
       >
         <HeroScene />
       </motion.div>

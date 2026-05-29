@@ -1,17 +1,17 @@
 @theme {
-  /* Monochrome-first system palette — cool neutrals, one global accent */
-  --color-background: #fafafa;
-  --color-surface: #ffffff;
-  --color-surface-2: #f5f5f5;
-  --color-foreground: #111111;
-  --color-muted: #6f6f6f;
-  --color-line: #e4e4e4;
-  --color-accent: #1b36ff;
-  --color-accent-soft: #e9ebff;
+  /* Black + yellow dark system */
+  --color-background: #050505;
+  --color-surface: #0c0c0c;
+  --color-surface-2: #141414;
+  --color-foreground: #f5f5f5;
+  --color-muted: #8a8a8a;
+  --color-line: #222222;
+  --color-accent: #facc15;
+  --color-accent-foreground: #0a0a0a;
+  --color-accent-soft: #1a1608;
 
   --radius-card: 1.5rem;
 
-  /* Ambient motion — slow, subtle, premium */
   --animate-float: float 10s ease-in-out infinite;
   --animate-float-slow: float 14s ease-in-out infinite;
 
@@ -75,17 +75,17 @@
   }
 }
 
-/* Isometric illustration palette — grayscale with sparing accent */
+/* Isometric illustration — dark wireframe with yellow accent */
 :root {
-  --iso-ink: #111111;
-  --iso-ink-2: #2a2a2a;
-  --iso-paper: #ffffff;
-  --iso-paper-2: #f5f5f5;
-  --iso-line: #d9d9d9;
-  --iso-line-soft: #e8e8e8;
-  --iso-side-r: #efefef;
-  --iso-side-l: #e6e6e6;
-  --iso-accent: #1b36ff;
+  --iso-ink: #f5f5f5;
+  --iso-ink-2: #a3a3a3;
+  --iso-paper: #141414;
+  --iso-paper-2: #1a1a1a;
+  --iso-line: #333333;
+  --iso-line-soft: #262626;
+  --iso-side-r: #1f1f1f;
+  --iso-side-l: #181818;
+  --iso-accent: #facc15;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -109,7 +109,6 @@
   animation: marquee 40s linear infinite;
 }
 
-/* SVG ambient primitives */
 .iso-pulse {
   animation: nodePulse 3.4s ease-in-out infinite;
 }
@@ -128,7 +127,6 @@
   animation: drift 16s ease-in-out infinite;
 }
 
-/* Faint technical dot grid */
 .bg-dotgrid {
   background-image: radial-gradient(var(--color-line) 1px, transparent 1px);
   background-size: 26px 26px;

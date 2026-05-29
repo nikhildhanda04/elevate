@@ -26,19 +26,22 @@ export default function Home() {
         <PlatformStrip />
         <Statement />
 
-        <section id="services" className="mx-auto max-w-7xl px-5 sm:px-8">
+        <section
+          id="services"
+          className="mx-auto max-w-7xl px-5 pt-24 pb-8 sm:px-8 sm:pt-32 sm:pb-12"
+        >
           <Reveal>
             <div className="max-w-2xl">
               <p className="text-sm font-medium uppercase tracking-[0.18em] text-accent">
                 What we do
               </p>
-              <h2 className="mt-5 font-display text-4xl font-semibold leading-[1.04] tracking-[-0.02em] text-foreground sm:text-5xl">
+              <h2 className="mt-6 font-display text-4xl font-extrabold leading-[1.04] tracking-[-0.02em] text-foreground sm:text-5xl">
                 Everything your business needs to win online — handled.
               </h2>
             </div>
           </Reveal>
 
-          <div className="divide-y divide-line">
+          <div className="mt-8 divide-y divide-line sm:mt-12">
             <Feature
               index="01"
               eyebrow="Google presence"
@@ -112,7 +115,7 @@ export default function Home() {
         <Stats />
         <Process />
         <Testimonial />
-        <CTASection />
+        {/* <CTASection /> */}
       </main>
       <Footer />
     </>

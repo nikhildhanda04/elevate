@@ -6,8 +6,8 @@ import { IsoPanel, IsoNode, IsoPath } from "./IsoKit";
 
 const LINE = "var(--iso-line)";
 const LINE_SOFT = "var(--iso-line-soft)";
-const INK = "#111111";
-const INK2 = "#2a2a2a";
+const INK = "var(--iso-ink)";
+const INK2 = "var(--iso-ink-2)";
 const PAPER2 = "var(--iso-paper-2)";
 const ACCENT = "var(--iso-accent)";
 const NS = "non-scaling-stroke";

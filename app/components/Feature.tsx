@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { Reveal } from "./Reveal";
+import { Reveal, RevealGroup, RevealItem } from "./Reveal";
 
 export type FeatureProps = {
   index: string;
@@ -21,7 +21,7 @@ export default function Feature({
   reverse = false,
 }: FeatureProps) {
   return (
-    <div className="grid items-center gap-12 py-20 md:grid-cols-2 md:gap-16 md:py-28">
+    <div className="grid items-center gap-14 py-28 md:grid-cols-2 md:gap-20 md:py-40">
       {/* copy */}
       <Reveal
         x={reverse ? 40 : -40}
@@ -32,20 +32,22 @@ export default function Feature({
           <span className="h-px w-8 bg-line" />
           {eyebrow}
         </div>
-        <h2 className="mt-5 max-w-md font-display text-4xl font-semibold leading-[1.02] tracking-[-0.02em] text-foreground sm:text-5xl">
+        <h2 className="mt-6 max-w-md font-display text-4xl font-extrabold leading-[1.02] tracking-[-0.02em] text-foreground sm:text-5xl">
           {title}
         </h2>
-        <p className="mt-5 max-w-md text-lg leading-relaxed text-muted">
+        <p className="mt-7 max-w-md text-lg leading-relaxed text-muted">
           {body}
         </p>
-        <ul className="mt-7 space-y-3">
+        <RevealGroup className="mt-9 space-y-4">
           {bullets.map((b) => (
-            <li key={b} className="flex items-start gap-3 text-foreground">
-              <Check />
-              <span className="text-[15px] leading-snug">{b}</span>
-            </li>
+            <RevealItem key={b}>
+              <div className="flex items-start gap-3 text-foreground">
+                <Check />
+                <span className="text-[15px] leading-snug">{b}</span>
+              </div>
+            </RevealItem>
           ))}
-        </ul>
+        </RevealGroup>
       </Reveal>
 
       {/* scene */}
@@ -69,7 +71,7 @@ function Check() {
       <svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden>
         <path
           d="M2.5 6.2 4.8 8.5 9.5 3.5"
-          stroke="#1b36ff"
+          stroke="var(--color-accent)"
           strokeWidth="2"
           strokeLinecap="round"
           strokeLinejoin="round"

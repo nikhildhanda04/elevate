@@ -3,13 +3,13 @@ import { Bricolage_Grotesque, Hanken_Grotesk } from "next/font/google";
 import "./globals.css";
 
 const display = Bricolage_Grotesque({
-  variable: "--font-display",
+  variable: "--font-bricolage",
   subsets: ["latin"],
   display: "swap",
 });
 
 const sans = Hanken_Grotesk({
-  variable: "--font-sans",
+  variable: "--font-hanken",
   subsets: ["latin"],
   display: "swap",
 });
